@@ -1,0 +1,169 @@
+F:\Project\EShop\server\bin\Debug\net8.0\appsettings.Development.json
+F:\Project\EShop\server\bin\Debug\net8.0\appsettings.json
+F:\Project\EShop\server\bin\Debug\net8.0\server.exe
+F:\Project\EShop\server\bin\Debug\net8.0\server.deps.json
+F:\Project\EShop\server\bin\Debug\net8.0\server.runtimeconfig.json
+F:\Project\EShop\server\bin\Debug\net8.0\server.dll
+F:\Project\EShop\server\bin\Debug\net8.0\server.pdb
+F:\Project\EShop\server\bin\Debug\net8.0\Microsoft.AspNetCore.OpenApi.dll
+F:\Project\EShop\server\bin\Debug\net8.0\Microsoft.OpenApi.dll
+F:\Project\EShop\server\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+F:\Project\EShop\server\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+F:\Project\EShop\server\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+F:\Project\EShop\server\obj\Debug\net8.0\server.csproj.AssemblyReference.cache
+F:\Project\EShop\server\obj\Debug\net8.0\server.GeneratedMSBuildEditorConfig.editorconfig
+F:\Project\EShop\server\obj\Debug\net8.0\server.AssemblyInfoInputs.cache
+F:\Project\EShop\server\obj\Debug\net8.0\server.AssemblyInfo.cs
+F:\Project\EShop\server\obj\Debug\net8.0\server.csproj.CoreCompileInputs.cache
+F:\Project\EShop\server\obj\Debug\net8.0\server.MvcApplicationPartsAssemblyInfo.cs
+F:\Project\EShop\server\obj\Debug\net8.0\server.MvcApplicationPartsAssemblyInfo.cache
+F:\Project\EShop\server\obj\Debug\net8.0\staticwebassets.build.json
+F:\Project\EShop\server\obj\Debug\net8.0\staticwebassets.development.json
+F:\Project\EShop\server\obj\Debug\net8.0\staticwebassets\msbuild.server.Microsoft.AspNetCore.StaticWebAssets.props
+F:\Project\EShop\server\obj\Debug\net8.0\staticwebassets\msbuild.build.server.props
+F:\Project\EShop\server\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.server.props
+F:\Project\EShop\server\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.server.props
+F:\Project\EShop\server\obj\Debug\net8.0\staticwebassets.pack.json
+F:\Project\EShop\server\obj\Debug\net8.0\scopedcss\bundle\server.styles.css
+F:\Project\EShop\server\obj\Debug\net8.0\server.csproj.Up2Date
+F:\Project\EShop\server\obj\Debug\net8.0\server.dll
+F:\Project\EShop\server\obj\Debug\net8.0\refint\server.dll
+F:\Project\EShop\server\obj\Debug\net8.0\server.pdb
+F:\Project\EShop\server\obj\Debug\net8.0\server.genruntimeconfig.cache
+F:\Project\EShop\server\obj\Debug\net8.0\ref\server.dll
+F:\Project\EShop\server\bin\Debug\net8.0\AutoMapper.dll
+F:\Project\EShop\server\bin\Debug\net8.0\Azure.Core.dll
+F:\Project\EShop\server\bin\Debug\net8.0\Azure.Identity.dll
+F:\Project\EShop\server\bin\Debug\net8.0\BCrypt.Net-Next.dll
+F:\Project\EShop\server\bin\Debug\net8.0\Humanizer.dll
+F:\Project\EShop\server\bin\Debug\net8.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+F:\Project\EShop\server\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+F:\Project\EShop\server\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+F:\Project\EShop\server\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+F:\Project\EShop\server\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+F:\Project\EShop\server\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+F:\Project\EShop\server\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.InMemory.dll
+F:\Project\EShop\server\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+F:\Project\EShop\server\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+F:\Project\EShop\server\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+F:\Project\EShop\server\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+F:\Project\EShop\server\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+F:\Project\EShop\server\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+F:\Project\EShop\server\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+F:\Project\EShop\server\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+F:\Project\EShop\server\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+F:\Project\EShop\server\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+F:\Project\EShop\server\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+F:\Project\EShop\server\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+F:\Project\EShop\server\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+F:\Project\EShop\server\bin\Debug\net8.0\Mono.TextTemplating.dll
+F:\Project\EShop\server\bin\Debug\net8.0\Newtonsoft.Json.dll
+F:\Project\EShop\server\bin\Debug\net8.0\System.CodeDom.dll
+F:\Project\EShop\server\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+F:\Project\EShop\server\bin\Debug\net8.0\System.Drawing.Common.dll
+F:\Project\EShop\server\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+F:\Project\EShop\server\bin\Debug\net8.0\System.Memory.Data.dll
+F:\Project\EShop\server\bin\Debug\net8.0\System.Runtime.Caching.dll
+F:\Project\EShop\server\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+F:\Project\EShop\server\bin\Debug\net8.0\System.Security.Permissions.dll
+F:\Project\EShop\server\bin\Debug\net8.0\System.Windows.Extensions.dll
+F:\Project\EShop\server\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+F:\Project\EShop\server\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+F:\Project\EShop\server\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+F:\Project\EShop\server\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+F:\Project\EShop\server\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+F:\Project\EShop\server\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+F:\Project\EShop\server\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+F:\Project\EShop\server\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+F:\Project\EShop\server\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+F:\Project\EShop\server\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+F:\Project\EShop\server\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+F:\Project\EShop\server\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+F:\Project\EShop\server\obj\Debug\net8.0\server.sourcelink.json
+f:\Project\EShop\server\bin\Debug\net8.0\BouncyCastle.Crypto.dll
+f:\Project\EShop\server\bin\Debug\net8.0\Razorpay.dll
+e:\Apexcart Full Stack project\server\bin\Debug\net8.0\appsettings.Development.json
+e:\Apexcart Full Stack project\server\bin\Debug\net8.0\appsettings.json
+e:\Apexcart Full Stack project\server\bin\Debug\net8.0\server.staticwebassets.endpoints.json
+e:\Apexcart Full Stack project\server\bin\Debug\net8.0\server.exe
+e:\Apexcart Full Stack project\server\bin\Debug\net8.0\server.deps.json
+e:\Apexcart Full Stack project\server\bin\Debug\net8.0\server.runtimeconfig.json
+e:\Apexcart Full Stack project\server\bin\Debug\net8.0\server.dll
+e:\Apexcart Full Stack project\server\bin\Debug\net8.0\server.pdb
+e:\Apexcart Full Stack project\server\bin\Debug\net8.0\AutoMapper.dll
+e:\Apexcart Full Stack project\server\bin\Debug\net8.0\Azure.Core.dll
+e:\Apexcart Full Stack project\server\bin\Debug\net8.0\Azure.Identity.dll
+e:\Apexcart Full Stack project\server\bin\Debug\net8.0\BCrypt.Net-Next.dll
+e:\Apexcart Full Stack project\server\bin\Debug\net8.0\Humanizer.dll
+e:\Apexcart Full Stack project\server\bin\Debug\net8.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+e:\Apexcart Full Stack project\server\bin\Debug\net8.0\Microsoft.AspNetCore.OpenApi.dll
+e:\Apexcart Full Stack project\server\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+e:\Apexcart Full Stack project\server\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+e:\Apexcart Full Stack project\server\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+e:\Apexcart Full Stack project\server\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+e:\Apexcart Full Stack project\server\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+e:\Apexcart Full Stack project\server\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.InMemory.dll
+e:\Apexcart Full Stack project\server\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+e:\Apexcart Full Stack project\server\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+e:\Apexcart Full Stack project\server\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+e:\Apexcart Full Stack project\server\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+e:\Apexcart Full Stack project\server\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+e:\Apexcart Full Stack project\server\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+e:\Apexcart Full Stack project\server\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+e:\Apexcart Full Stack project\server\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+e:\Apexcart Full Stack project\server\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+e:\Apexcart Full Stack project\server\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+e:\Apexcart Full Stack project\server\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+e:\Apexcart Full Stack project\server\bin\Debug\net8.0\Microsoft.OpenApi.dll
+e:\Apexcart Full Stack project\server\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+e:\Apexcart Full Stack project\server\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+e:\Apexcart Full Stack project\server\bin\Debug\net8.0\Mono.TextTemplating.dll
+e:\Apexcart Full Stack project\server\bin\Debug\net8.0\Newtonsoft.Json.dll
+e:\Apexcart Full Stack project\server\bin\Debug\net8.0\BouncyCastle.Crypto.dll
+e:\Apexcart Full Stack project\server\bin\Debug\net8.0\Razorpay.dll
+e:\Apexcart Full Stack project\server\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+e:\Apexcart Full Stack project\server\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+e:\Apexcart Full Stack project\server\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+e:\Apexcart Full Stack project\server\bin\Debug\net8.0\System.CodeDom.dll
+e:\Apexcart Full Stack project\server\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+e:\Apexcart Full Stack project\server\bin\Debug\net8.0\System.Drawing.Common.dll
+e:\Apexcart Full Stack project\server\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+e:\Apexcart Full Stack project\server\bin\Debug\net8.0\System.Memory.Data.dll
+e:\Apexcart Full Stack project\server\bin\Debug\net8.0\System.Runtime.Caching.dll
+e:\Apexcart Full Stack project\server\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+e:\Apexcart Full Stack project\server\bin\Debug\net8.0\System.Security.Permissions.dll
+e:\Apexcart Full Stack project\server\bin\Debug\net8.0\System.Windows.Extensions.dll
+e:\Apexcart Full Stack project\server\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+e:\Apexcart Full Stack project\server\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+e:\Apexcart Full Stack project\server\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+e:\Apexcart Full Stack project\server\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+e:\Apexcart Full Stack project\server\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+e:\Apexcart Full Stack project\server\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+e:\Apexcart Full Stack project\server\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+e:\Apexcart Full Stack project\server\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+e:\Apexcart Full Stack project\server\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+e:\Apexcart Full Stack project\server\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+e:\Apexcart Full Stack project\server\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+e:\Apexcart Full Stack project\server\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+e:\Apexcart Full Stack project\server\obj\Debug\net8.0\server.csproj.AssemblyReference.cache
+e:\Apexcart Full Stack project\server\obj\Debug\net8.0\rpswa.dswa.cache.json
+e:\Apexcart Full Stack project\server\obj\Debug\net8.0\server.GeneratedMSBuildEditorConfig.editorconfig
+e:\Apexcart Full Stack project\server\obj\Debug\net8.0\server.AssemblyInfoInputs.cache
+e:\Apexcart Full Stack project\server\obj\Debug\net8.0\server.AssemblyInfo.cs
+e:\Apexcart Full Stack project\server\obj\Debug\net8.0\server.csproj.CoreCompileInputs.cache
+e:\Apexcart Full Stack project\server\obj\Debug\net8.0\server.MvcApplicationPartsAssemblyInfo.cs
+e:\Apexcart Full Stack project\server\obj\Debug\net8.0\server.MvcApplicationPartsAssemblyInfo.cache
+e:\Apexcart Full Stack project\server\obj\Debug\net8.0\rjimswa.dswa.cache.json
+e:\Apexcart Full Stack project\server\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+e:\Apexcart Full Stack project\server\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+e:\Apexcart Full Stack project\server\obj\Debug\net8.0\scopedcss\bundle\server.styles.css
+e:\Apexcart Full Stack project\server\obj\Debug\net8.0\staticwebassets.build.json
+e:\Apexcart Full Stack project\server\obj\Debug\net8.0\staticwebassets.build.json.cache
+e:\Apexcart Full Stack project\server\obj\Debug\net8.0\staticwebassets.development.json
+e:\Apexcart Full Stack project\server\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+e:\Apexcart Full Stack project\server\obj\Debug\net8.0\server.csproj.Up2Date
+e:\Apexcart Full Stack project\server\obj\Debug\net8.0\server.dll
+e:\Apexcart Full Stack project\server\obj\Debug\net8.0\refint\server.dll
+e:\Apexcart Full Stack project\server\obj\Debug\net8.0\server.pdb
+e:\Apexcart Full Stack project\server\obj\Debug\net8.0\server.genruntimeconfig.cache
+e:\Apexcart Full Stack project\server\obj\Debug\net8.0\ref\server.dll
